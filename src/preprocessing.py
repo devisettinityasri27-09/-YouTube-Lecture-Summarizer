@@ -12,7 +12,7 @@ def convert_lowercase(text):
 
 
 def remove_special_characters(text):
-    return re.sub(r'[^a-zA-Z0-9\s]', '', text)
+    return re.sub(r'[^a-zA-Z0-9\s.!?]', '', text)
 
 
 def remove_extra_spaces(text):
@@ -29,18 +29,23 @@ def remove_stopwords(text):
     return " ".join(filtered_words)
 
 
+# Load original transcript
 text = load_transcript()
 
+# Preprocessing
 text = convert_lowercase(text)
 text = remove_special_characters(text)
 text = remove_extra_spaces(text)
 
 clean_text = remove_stopwords(text)
 
-print("Text After Stopword Removal:")
+# Display results
+print("Cleaned Text:")
 print(clean_text[:500])
 
 print("\nTotal characters:", len(clean_text))
+
+# Save cleaned transcript
 with open("outputs/cleaned_transcript.txt", "w", encoding="utf-8") as file:
     file.write(clean_text)
 
