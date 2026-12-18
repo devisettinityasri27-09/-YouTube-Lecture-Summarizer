@@ -19,7 +19,7 @@ def get_transcript(url):
 
     if video_id is None:
         print("Invalid YouTube URL")
-        return
+        return None
 
     try:
         api = YouTubeTranscriptApi()
@@ -34,12 +34,15 @@ def get_transcript(url):
         return None
 
 
-url = input("Enter YouTube URL: ")
+# Run separately when testing this file
+if __name__ == "__main__":
 
-transcript_text = get_transcript(url)
+    url = input("Enter YouTube URL: ")
 
-if transcript_text:
-    with open("outputs/transcript.txt", "w", encoding="utf-8") as file:
-        file.write(transcript_text)
+    transcript_text = get_transcript(url)
 
-    print("\nTranscript saved successfully!")
+    if transcript_text:
+        with open("outputs/transcript.txt", "w", encoding="utf-8") as file:
+            file.write(transcript_text)
+
+        print("\nTranscript saved successfully!")
