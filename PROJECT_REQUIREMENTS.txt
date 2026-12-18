@@ -1,0 +1,42 @@
+PROJECT: YouTube Lecture Summarizer – AI Study Assistant
+
+1. PROJECT OBJECTIVE
+To extract YouTube lecture transcripts and generate
+AI-powered summaries, notes, questions and MCQs.
+
+2. PROGRAMMING LANGUAGE
+Python 3.13
+
+3. DEVELOPMENT ENVIRONMENT
+Visual Studio Code
+Windows OS
+
+4. INITIAL LIBRARIES
+- Streamlit: Web application development
+- YouTube Transcript API: Transcript extraction
+- NLTK: NLP preprocessing
+- NumPy: Numerical operations
+- Pandas: Data manipulation
+
+5. FUTURE LIBRARIES
+- Transformers
+- PyTorch
+- ReportLab
+- Sentence Transformers
+
+6. PROJECT FEATURES
+- YouTube transcript extraction
+- Text preprocessing
+- Lecture summarization
+- Topic extraction
+- Question generation
+- MCQ generation
+- PDF notes generation
+- Chat with lecture
+
+7. DEVELOPMENT APPROACH
+Practical → Testing → Theory → Documentation
+
+8. DEVELOPMENT ENVIRONMENT
+Virtual Environment: venv
+Package Manager: pip
